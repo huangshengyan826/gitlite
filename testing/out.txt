@@ -1,0 +1,21 @@
+samples/Bonus-diff-01.in:
+command/check: diff
+Expected:
+diff --gitlite a/f.txt b/f.txt
+--- a/f.txt
++++ b/f.txt
+@@ -1,1 +1,1 @@
+-This is a wug.
++Another wug.
+Actual:
+
+Diff:
+--- expected
++++ actual
+@@ -1,6 +0,0 @@
+-diff --gitlite a/f.txt b/f.txt
+---- a/f.txt
+-+++ b/f.txt
+-@@ -1,1 +1,1 @@
+--This is a wug.
+-+Another wug.

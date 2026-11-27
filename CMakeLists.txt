@@ -6,7 +6,26 @@ project(gitlite LANGUAGES CXX)
 # 要求：
 # 1. 在 build/ 中创建一个名称为 gitlite 的可执行目标；
 # 2. 将 main.cpp 和所有需要的实现文件加入该目标；
+add_executable(gitlite
+    main.cpp
+    src/Commit.cpp
+    src/GitliteException.cpp
+    src/Repository.cpp
+    src/SomeObj.cpp
+    src/Utils.cpp
+
+    src/Log.cpp
+    src/Tag.cpp
+    src/Branch.cpp
+    src/Checkout.cpp
+    src/Merge.cpp
+    src/Remote.cpp
+)
 # 3. 自行设置所需的 C++ 标准、头文件目录和编译选项。
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+include_directories(include)
 
 
 # ==================== ACMOJ 配置（请勿删除）====================
